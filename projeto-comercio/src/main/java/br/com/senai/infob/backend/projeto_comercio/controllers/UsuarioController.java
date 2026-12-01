@@ -19,7 +19,7 @@ public class UsuarioController {
     private UsuarioService usuarioService;
 
 
-    @PostMapping
+    @PostMapping ("/cadastrar")
     public Usuario cadastrar(@RequestBody Usuario usuario) {
         return usuarioService.cadastrar(usuario);
     }
